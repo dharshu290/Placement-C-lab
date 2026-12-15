@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main()
+{
+	int a,b,add,sub,mul,div,mod;
+	printf("Enter a and b values:");
+	scanf("%d%d" ,&a,&b);
+	printf("%d,%d,%d,%d,%d",a+b,a-b,a*b,a%b,a/b);
+	return 0;
+}
