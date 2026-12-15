@@ -1,0 +1,10 @@
+#include<stdio.h>
+void workout(int a)
+{
+printf("i have burned %d calories",a);
+}
+int main()
+{
+workout (100);
+return 0;
+}
