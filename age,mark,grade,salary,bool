@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main() 
+{
+    int age=10;
+    float mark=88;
+    char grade='A';
+    double salary=25000.18;
+    bool pass=true;
+    cout<<"age="<<age<<endl;
+    cout<<"mark="<<mark<<endl;
+    cout<<"grade="<<grade<<endl;
+    cout<<"salary="<<salary<<endl;
+    cout<<"bool="<<pass<<endl;
+    return 0;
+}    
