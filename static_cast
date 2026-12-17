@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+
+int main() 
+{
+    float a=5.5,b=7.5;
+    int c=static_cast<int>(b/a);
+    cout<<c;
+    int d=static_cast<int>(b+a);
+    cout<<d;
+    return 0;
+}    
