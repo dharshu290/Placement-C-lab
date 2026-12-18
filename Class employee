@@ -1,0 +1,33 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class employee
+{
+private:
+    string name;
+    int salary;
+
+public:
+    void address(float s,string n)
+{
+    name = n;
+    salary = s; 
+} 
+
+    void display()
+    {
+        cout << "Name: " << name << endl;
+        cout << "salary: " << salary << endl;
+    }
+};
+
+int main()
+{
+    employee m;
+
+    m.address(14.543, "mani");
+    m.display();
+
+    return 0;
+}
